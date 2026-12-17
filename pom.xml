@@ -156,13 +156,13 @@
 <distributionManagement>
     <repository>
         <id>maven-releases</id>
-        <url>http://18.60.226.248:8081/repository/maven-releases/
+        <url>http://40.192.3.56:8081/repository/maven-releases/
 </url>
     </repository>
 
     <snapshotRepository>
         <id>maven-snapshots</id>
-        <url>http://18.60.226.248:8081/repository/maven-snapshots/</url>
+        <url>http://40.192.3.56:8081/repository/maven-snapshots/</url>
     </snapshotRepository>
 </distributionManagement>
 
